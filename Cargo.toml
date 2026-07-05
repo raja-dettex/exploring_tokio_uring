@@ -1,0 +1,12 @@
+[package]
+name = "exploring_tokio_io_uring"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ctrlc = "3.5.2"
+tokio = { version = "1.52.3", features = ["full"] }
+tokio-uring = "0.5.0"
+tokio-util = "0.7.18"
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
